@@ -1,0 +1,22 @@
+# Backend
+Backend/bin/
+Backend/obj/
+Backend/Migrations/
+Backend/*.user
+Backend/appsettings.Development.json
+
+# Frontend
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.vite/
+
+# IDE
+.vs/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
